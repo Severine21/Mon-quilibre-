@@ -1,0 +1,19 @@
+MON ÉQUILIBRE — première version
+
+Contenu :
+- index.html : application
+- manifest.webmanifest : configuration installable
+- sw.js : cache hors connexion après le premier chargement
+
+Pour l'utiliser :
+1. Héberger les trois fichiers ensemble sur un hébergement HTTPS (par exemple GitHub Pages).
+2. Ouvrir l'adresse dans Safari sur l'iPhone et charger une première fois l'application avec Internet.
+3. Dans Safari, toucher Partager > Sur l'écran d'accueil.
+4. Ouvrir ensuite l'icône Mon Équilibre. Les fichiers de l'application sont mis en cache pour une utilisation hors connexion.
+
+Important :
+- Les données sont conservées localement dans le navigateur/appareil.
+- Exporter régulièrement une sauvegarde depuis Paramètres.
+- Ne pas effacer les données du site sans avoir exporté la sauvegarde.
+- Cette version ne se connecte à aucun compte bancaire et ne déplace pas réellement l'argent.
+- Les notifications automatiques en arrière-plan ne sont pas activées ; les alertes de budget apparaissent dans l'application.

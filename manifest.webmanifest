@@ -1,0 +1,10 @@
+{
+  "name": "Mon Équilibre",
+  "short_name": "Mon Équilibre",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f0ec",
+  "theme_color": "#f4e5e5",
+  "lang": "fr",
+  "icons": []
+}
